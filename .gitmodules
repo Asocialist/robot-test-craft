@@ -1,0 +1,3 @@
+[submodule "halo_mujoco/ml-halo"]
+	path = halo_mujoco/ml-halo
+	url = git@github.com:Asocialist/ml-halo.git
